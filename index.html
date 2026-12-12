@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>goodmood. — Daily Inspiration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="img.jpg">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <span class="logo-icon">☼</span>
+            goodmood.
+        </a>
+
+        <button class="saved-btn" id="savedBtn">
+            ♧ Saved <span id="savedCount">0</span>
+        </button>
+    </header>
+
+    <main class="container">
+
+        <div class="hero">
+            <div class="label">
+                <span class="red-dot"></span>
+                THE DAILY PICK-ME-UP
+            </div>
+
+            <h1>
+                Mood,<span>lifted.</span>
+            </h1>
+
+            <p>A little wisdom or a good laugh. Take what you need today.</p>
+
+            <div class="tabs">
+                <button class="tab active" id="quotesTab">
+                    ❝ Quotes
+                </button>
+
+                <button class="tab" id="jokesTab">
+                    ☺ Jokes
+                </button>
+            </div>
+        </div>
+
+        <section class="quote-card">
+
+            <div class="card-top">
+                <span class="category" id="category">
+                    ❝ A LITTLE PERSPECTIVE
+                </span>
+
+                <span class="number" id="number">№ 01</span>
+            </div>
+
+            <div class="card-content">
+
+                <div class="quote-content">
+                    <h2 id="quoteText">
+                        "The secret of getting ahead is getting started."
+                    </h2>
+
+                    <p class="author" id="author">
+                        — Mark Twain
+                    </p>
+                </div>
+
+                <div class="illustration" id="illustration">
+                    <span>☀</span>
+                    <div class="sparkle sparkle-one">✦</div>
+                    <div class="sparkle sparkle-two">✧</div>
+                    <div class="sparkle sparkle-three">✧</div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="actions">
+
+            <button class="new-btn" id="newBtn">
+                ⚒ <span id="newBtnText">New quote</span>
+            </button>
+
+            <div class="right-actions">
+                <button class="action-btn" id="copyBtn">
+                    ▢ Copy
+                </button>
+
+                <button class="action-btn" id="saveBtn">
+                    ♧ Save
+                </button>
+            </div>
+
+        </div>
+
+        <div class="saved-panel" id="savedPanel">
+
+            <div class="saved-header">
+                <h3>Your saved items</h3>
+                <button id="closeSaved">✕</button>
+            </div>
+
+            <div id="savedItems" class="saved-items">
+                <p class="empty-message">Nothing saved yet.</p>
+            </div>
+
+        </div>
+
+        <footer>
+            Made for a better mood. <span>♥</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
